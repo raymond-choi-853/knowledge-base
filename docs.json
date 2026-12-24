@@ -1,20 +1,41 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Fukui Sushi Knowledge Base",
+  "name": "Toronto Sushi Knowledge Base",
   "colors": {
     "primary": "#0B6BB3",
     "light": "#3B9CD9",
     "dark": "#0B6BB3"
   },
+  "favicon": "/favicon.svg",
   "navigation": {
     "groups": [
       {
-        "group": "Home",
+        "group": "Sushi & Sashimi",
         "pages": [
-          "index"
+          "dragon-roll",
+          "spider-roll",
+          "makisu",
+          "rice-cooking-methods-for-sushi"
+        ]
+      },
+      {
+        "group": "More Topics",
+        "pages": [
+          "tatami-room",
+          "food-safety-certification",
+          "fish-slicing-techniques"
+        ]
+      },
+      {
+        "group": "About",
+        "pages": [
+          "about-this-guide"
         ]
       }
     ]
+  },
+  "footer": {
+    "socials": {}
   }
 }
