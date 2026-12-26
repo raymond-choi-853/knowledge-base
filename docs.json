@@ -13,6 +13,8 @@
       {
         "group": "Sushi & Sashimi",
         "pages": [
+          "california-roll",
+          "rainbow-roll",
           "dragon-roll",
           "spider-roll",
           "makisu",
@@ -23,6 +25,10 @@
       {
         "group": "More Topics",
         "pages": [
+          "ebi",
+          "japanese-knife",
+          "ponzu-sauce",
+          "display-refrigerator",
           "tatami-room",
           "food-safety-certification",
           "fish-slicing-techniques"
