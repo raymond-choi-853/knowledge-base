@@ -11,6 +11,12 @@
   "navigation": {
     "groups": [
       {
+        "group": "Dining",
+        "pages": [
+          "special-occasion-dining"
+        ]
+      },
+      {
         "group": "Sushi & Sashimi",
         "pages": [
           "sea-urchin-sushi",
@@ -38,7 +44,10 @@
           "tatami-room",
           "food-safety-certification",
           "fish-slicing-techniques",
-          "sustainable-seafood-certification"
+          "sustainable-seafood-certification",
+          "hibachi-table",
+          "japanese-culinary-craftsmanship",
+          "menu-architecture"
         ]
       },
       {
