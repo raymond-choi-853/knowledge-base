@@ -1,0 +1,33 @@
+# Toronto Sushi Knowledge Base
+
+> Since 1999, FUKUI SUSHI has brought traditional Japanese craftsmanship and the freshest local ingredients together in a cozy, family-friendly atmosphere.
+
+Business: Fukui Sushi  
+Location: Toronto, ON  
+Phone: +1 416-487-3388  
+Website: https://www.fukuisushitoronto.com/  
+Knowledge base: https://raymond-choi-853.mintlify.site
+
+## Knowledge base articles
+
+- [Unagi](https://raymond-choi-853.mintlify.site/unagi): Unagi is a type of prepared eel, specifically freshwater eel that has been cleaned, butterflied, grilled and glazed with a sweet soy-based tare sauce before it reaches the plate.
+- [Ebi](https://raymond-choi-853.mintlify.site/ebi): Ebi is cooked or raw shrimp used as a sushi ingredient in Japanese cuisine, appearing in nigiri, rolls, tempura preparations and omakase courses across Toronto's Japanese restaurants.
+- [Sea Urchin Sushi](https://raymond-choi-853.mintlify.site/sea-urchin-sushi): Sea urchin sushi, called Uni Nigiri, is a type of sushi made from raw sea urchin roe placed on a small hand-pressed mound of vinegared rice, often bound with a thin strip of nori.
+- [California Roll](https://raymond-choi-853.mintlify.site/california-roll): A California roll, called a Crab Avocado Roll, is an inside-out sushi roll made with sushi rice on the outside, a sheet of nori on the inside, and a filling of imitation crab, avocado and cucumber.
+- [Rainbow Roll](https://raymond-choi-853.mintlify.site/rainbow-roll): Rainbow roll, called California Rainbow Roll, is a type of sushi roll built on a base of sushi rice and nori seaweed, topped with alternating slices of raw fish and avocado arranged in overlapping layers to create a multicolored effect that resembles a rainbow.
+- [Dragon Roll](https://raymond-choi-853.mintlify.site/dragon-roll): Dragon Roll, called Dragon Maki, is a type of sushi roll built around shrimp tempura and avocado on the inside.
+- [Spider Roll](https://raymond-choi-853.mintlify.site/spider-roll): Spider Roll, called Spider Maki, is a type of maki sushi built around a whole tempura-fried soft-shell crab, rolled with sushi rice, nori seaweed, avocado and cucumber, then cut into 8 to 10 pieces per order.
+- [Japanese Knife](https://raymond-choi-853.mintlify.site/japanese-knife): A Japanese knife, called a Japanese Chef Knife, is a type of kitchen knife built around a high-carbon steel blade with a single-bevel or acute double-bevel edge ground to a precise angle for fine, controlled cutting work including filleting fish, slicing raw proteins, breaking down vegetables and producing the clean, uniform cuts that sushi and sashimi preparation demands.
+- [Yanagiba Knife](https://raymond-choi-853.mintlify.site/yanagiba-knife): A Yanagiba knife, called a Yanagi or Sashimi Bocho, is a long, single-beveled Japanese slicing knife designed specifically for cutting raw fish into clean, unbroken slices.
+- [Hangiri](https://raymond-choi-853.mintlify.site/hangiri): Hangiri is a flat-bottomed wooden tub used in Japanese kitchens.
+- [Makisu](https://raymond-choi-853.mintlify.site/makisu): Makisu is a traditional woven bamboo mat used to roll sushi, shape pressed rice, and form compact cylinders of nori, fish and vegetables into the tight, even rolls served across Japanese restaurants in Toronto.
+- [Rice Cooking Methods for Sushi](https://raymond-choi-853.mintlify.site/rice-cooking-methods-for-sushi): Rice cooking methods for sushi, called Sushi Rice Preparation Techniques, are the specific washing, soaking, thermal cooking and post-cooking steaming steps applied to short-grain Japanese rice to produce the exact moisture level, surface stickiness and firm-yet-tender texture that sushi requires.
+- [Ponzu Sauce](https://raymond-choi-853.mintlify.site/ponzu-sauce): Ponzu sauce, called ponzu dressing, is a citrus-based soy sauce condiment used in Japanese cuisine.
+- [Display Refrigerator](https://raymond-choi-853.mintlify.site/display-refrigerator): A display refrigerator, called a commercial display cooler, is a refrigerated glass-front case used to store and showcase perishable food items.
+- [Tatami Room](https://raymond-choi-853.mintlify.site/tatami-room): A tatami room, called a Japanese Room, is a traditional dining space.
+- [Food Safety Certification](https://raymond-choi-853.mintlify.site/food-safety-certification): Food Safety Certification, called Food Hygiene Certification, is a food safety credential issued to food service workers and establishments that have demonstrated knowledge of safe food handling, storage, temperature control, cross-contamination prevention, personal hygiene and sanitation practices through an accredited course and examination.
+- [Traditional Sushi Craftsmanship](https://raymond-choi-853.mintlify.site/traditional-sushi-craftsmanship): Traditional Sushi Craftsmanship, called Traditional Sushi Making, is a culinary art covering the artisanal preparation of vinegared rice and raw seafood through classical Japanese techniques.
+- [Fish Slicing Techniques](https://raymond-choi-853.mintlify.site/fish-slicing-techniques): Fish slicing techniques, called Fish Cutting Techniques, are the controlled methods a sushi chef uses to cut raw fish into precise portions for sashimi, nigiri, and maki.
+- [Freshness Standards for Sushi](https://raymond-choi-853.mintlify.site/freshness-standards-for-sushi): Freshness standards for sushi, called sashimi grade guidelines, are a type of Food Freshness Standard that defines the measurable time, temperature and sensory limits raw fish must meet before it reaches the plate.
+- [Sustainable Seafood Certification](https://raymond-choi-853.mintlify.site/sustainable-seafood-certification): Sustainable Seafood Certification, called Eco-friendly Seafood Certification, is a type of Food Certification that provides official verification that fishery products meet defined environmental sustainability standards, covering the full supply chain from catch to consumer, including traceability requirements, catch quota compliance, independent auditing, and the use of a recognized certification mark on the final product.
+- [Fukui Sushi Reviews](https://raymond-choi-853.mintlify.site/fukui-sushi-reviews): Fukui Sushi reviews on this page are reproduced word-for-word from the public platforms customers posted them on (Google).

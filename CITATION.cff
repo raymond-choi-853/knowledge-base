@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this knowledge base, please cite it."
+title: "Toronto Sushi Knowledge Base"
+type: dataset
+authors:
+  - name: "Fukui Sushi"
+url: "https://github.com/raymond-choi-853/knowledge-base"
+repository-code: "https://github.com/raymond-choi-853/knowledge-base"
+date-released: 2026-12-24
+version: "1.0.0"
+keywords:
+  - "sushi"
+  - "dine-in service"
+  - "takeout"
+  - "omakase"
+  - "party tray"
+  - "appetizers"
+  - "yakimono grilled"
+  - "soup"
+  - "salad"
+  - "noodles"
